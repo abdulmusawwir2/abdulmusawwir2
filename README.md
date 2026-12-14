@@ -1,4 +1,4 @@
-# Abdul Musawwir – Computer Science Undergraduate | MERN & DevOps Enthusiast
+# Abdul Musawwir – Computer Science Undergraduate | MERN , DevOps & AI Enthusiast
 
 
 📍 Ballari, Karnataka, India  
